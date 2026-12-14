@@ -23,7 +23,7 @@
 
 ## Freshness
 
-Audited on the 1st of every month via GitHub Actions for newly announced 2027 Trade Mission dates, TBD shows, and organizer link updates, with automatic Cloudflare Pages deployment on updates.
+Checked every month for newly announced 2027 Trade Mission dates, TBD shows, changed dates and organizer link updates; changes are reviewed before they go live.
 
 ## Related Free USAEDC Tools by Duess Strategies
 
